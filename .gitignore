@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.csv
+shortscheck-report.json
+.env
+.env.*
